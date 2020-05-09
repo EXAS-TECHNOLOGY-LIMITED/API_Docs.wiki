@@ -4,3 +4,4 @@
  - ALLCOIN站请求地址为：api.allcoin.ca
  - OKUBIT站请求地址为：api.okubit.com
  - KOREA站请求地址为：api.bcex.kr
+ - EBX站请求地址为：api.ebx.kz
